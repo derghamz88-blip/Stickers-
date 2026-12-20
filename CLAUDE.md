@@ -1,14 +1,14 @@
 # CLAUDE.md — Stickers- (IAT Stickers)
 
+> **Read first:** the private repo `derghamz88-blip/iat-hub` (CLAUDE.md there) is the entry point and full map of all IAT apps; then come back here.
+
 Static pages (`stickers.html` is the live one; `stickers (8).html` is an old copy, do not edit), GitHub Pages: derghamz88-blip.github.io/Stickers-/stickers.html. Live on merge.
 
 ## What it does
 Phone app to build sticker lists for Fresh whole chicken, goods, KANZ ALMADAM and tender, with Today / Next Day print buttons, per-sheet Undo/Clear and custom items (＋ صنف).
 
-## How it prints (OneDrive via Microsoft Graph, user signs in)
-- Reads/writes the OneDrive workbook `print stickers.xlsx` (sheets: fresh whole chicken, goods, KANZ ALMADAM, tender) through `graph.microsoft.com/v1.0/me/drive/...workbook`.
-- Sends print requests as signal files at OneDrive root: `sticker_signal.json` (small stickers) and `big_sticker_signal.json` (big), big item list `big_items.json`. `print_stickers.py` on the laptops (iat-laptop/printing) reads the signals and prints with ZebraDesigner. Main laptop role = small, second laptop = big.
-- Do not rename the workbook, sheets or signal files (map section 3). Local keys `stk_*` (error log, file id, big items).
+## How it prints
+Reads/writes the print workbook on OneDrive through Microsoft Graph (user signs in) and sends print requests as signal files that the laptop print script reads. Do not rename the workbook, its sheets or the signal files. Local keys `stk_*`. Details: private repo iat-hub, `docs/apps/phone-apps.md` and `docs/FILES.md`.
 
 ## Rules (قواعد ثابتة)
 - Before any change read `IAT_APPS_MAP.md` (OneDrive `IAT_backup\`) and open the latest real file; never rely on an old chat or memory. After a change, update its change log (سجل التعديلات) and tell Dergham where the new file goes.
@@ -30,3 +30,5 @@ Any PR that changes how this app works, a rule, a file location or a definition 
 
 ## Recent changes
 - 2026-12-20: Cleaned the text (stray escape marks, spacing); added "Keep this file current" and this log.
+- 2026-12-20: Added the "Read first" pointer to the private iat-hub repo (map of all apps).
+- 2026-12-20: Internal details (paths, backend names, PIN scheme) moved to the private iat-hub; this file keeps only generic text.
