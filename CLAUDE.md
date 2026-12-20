@@ -1,5 +1,7 @@
 # CLAUDE.md — Stickers- (IAT Stickers)
 
+> **Read first:** the private repo `derghamz88-blip/iat-hub` (CLAUDE.md there) is the entry point and full map of all IAT apps; then come back here.
+
 Static pages (`stickers.html` is the live one; `stickers (8).html` is an old copy, do not edit), GitHub Pages: derghamz88-blip.github.io/Stickers-/stickers.html. Live on merge.
 
 ## What it does
@@ -30,3 +32,4 @@ Any PR that changes how this app works, a rule, a file location or a definition 
 
 ## Recent changes
 - 2026-12-20: Cleaned the text (stray escape marks, spacing); added "Keep this file current" and this log.
+- 2026-12-20: Added the "Read first" pointer to the private iat-hub repo (map of all apps).
